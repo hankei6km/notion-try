@@ -1,6 +1,6 @@
 {
   "name": "@hankei6km/notion-try",
-  "version": "0.0.0",
+  "version": "0.0.1",
   "description": "A command-line tool for retrieving and updating Notion pages in Markdown format",
   "license": "MIT",
   "author": "hankei6km <hankei6km@gmail.com> (https://github.com/hankei6km)",
