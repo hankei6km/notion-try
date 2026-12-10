@@ -25,7 +25,6 @@ describe('pageCmd', () => {
         }
         await pageCmd({
             client: client as any,
-            dataSourceId: 'test-data-source-id',
             pageId: pageId,
             baseDir: baseDir,
             trick: false,
@@ -60,7 +59,6 @@ describe('pageCmd', () => {
         }
         await pageCmd({
             client: client as any,
-            dataSourceId: 'test-data-source-id',
             pageId: pageId,
             baseDir: baseDir,
             trick: true,
@@ -95,7 +93,6 @@ describe('pageCmd', () => {
         }
         await pageCmd({
             client: client as any,
-            dataSourceId: 'test-data-source-id',
             pageId: pageId,
             baseDir: baseDir,
             trick: false,

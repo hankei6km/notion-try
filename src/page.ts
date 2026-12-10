@@ -5,7 +5,6 @@ import { trickApply } from './lib/trick.ts'
 
 export type PageOptions = {
     client: Client
-    dataSourceId: string
     pageId: string
     baseDir: string,
     trick: boolean
