@@ -43,7 +43,6 @@ describe('updateCmd', () => {
         }
         await updateCmd({
             client: client as any,
-            dataSourceId: 'test-data-source-id',
             pageId: pageId,
             baseDir: baseDir,
             trick: false,
@@ -78,7 +77,6 @@ describe('updateCmd', () => {
         }
         await updateCmd({
             client: client as any,
-            dataSourceId: 'test-data-source-id',
             pageId: pageId,
             baseDir: baseDir,
             trick: true,
@@ -118,7 +116,6 @@ describe('updateCmd', () => {
         }
         await updateCmd({
             client: client as any,
-            dataSourceId: 'test-data-source-id',
             pageId: pageId,
             baseDir: baseDir,
             trick: true,
@@ -172,7 +169,6 @@ describe('updateCmd', () => {
         }
         await updateCmd({
             client: client as any,
-            dataSourceId: 'test-data-source-id',
             pageId: pageId,
             baseDir: baseDir,
             trick: true,

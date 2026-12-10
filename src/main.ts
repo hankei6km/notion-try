@@ -22,11 +22,6 @@ yargs(hideBin(process.argv))
                     describe: 'Notion integration token',
                     demandOption: true,
                 })
-                .option('data-source-id', {
-                    type: 'string',
-                    describe: 'Notion data source ID',
-                    demandOption: true,
-                })
                 .option('page-id', {
                     type: 'string',
                     describe: 'Notion page ID',
@@ -53,7 +48,6 @@ yargs(hideBin(process.argv))
         async (argv) => {
             await pageCmd({
                 client: new Client({ auth: argv.auth }),
-                dataSourceId: argv.dataSourceId,
                 pageId: argv.pageId,
                 baseDir: argv.baseDir,
                 trick: argv.trick,
@@ -72,11 +66,6 @@ yargs(hideBin(process.argv))
                 .option('auth', {
                     type: 'string',
                     describe: 'Notion integration token',
-                    demandOption: true,
-                })
-                .option('data-source-id', {
-                    type: 'string',
-                    describe: 'Notion data source ID',
                     demandOption: true,
                 })
                 .option('page-id', {
@@ -117,7 +106,6 @@ yargs(hideBin(process.argv))
         async (argv) => {
             await updateCmd({
                 client: new Client({ auth: argv.auth }),
-                dataSourceId: argv.dataSourceId,
                 pageId: argv.pageId,
                 baseDir: argv.baseDir,
                 trick: argv.trick,

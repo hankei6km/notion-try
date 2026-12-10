@@ -31,15 +31,14 @@ notion-try page
 Fetch pages as Markdown from Notion database
 
 Options:
-  --version         Show version number                                [boolean]
-  --help            Show help                                          [boolean]
-  --auth            Notion integration token                 [string] [required]
-  --data-source-id  Notion data source ID                    [string] [required]
-  --page-id         Notion page ID                           [string] [required]
-  --base-dir        Base directory for output
+  --version     Show version number                                    [boolean]
+  --help        Show help                                              [boolean]
+  --auth        Notion integration token                     [string] [required]
+  --page-id     Notion page ID                               [string] [required]
+  --base-dir    Base directory for output
                                     [string] [default: "/workspaces/notion-try"]
-  --trick           Use trick mode                    [boolean] [default: false]
-  --mdast-tree      Save as mdast tree for debugging  [boolean] [default: false]
+  --trick       Use trick mode                        [boolean] [default: false]
+  --mdast-tree  Save as mdast tree for debugging      [boolean] [default: false]
 
 $ notion-try update --help
 
@@ -51,7 +50,6 @@ Options:
   --version         Show version number                                [boolean]
   --help            Show help                                          [boolean]
   --auth            Notion integration token                 [string] [required]
-  --data-source-id  Notion data source ID                    [string] [required]
   --page-id         Notion page ID                           [string] [required]
   --base-dir        Base directory for output
                                     [string] [default: "/workspaces/notion-try"]

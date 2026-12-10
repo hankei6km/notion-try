@@ -6,7 +6,6 @@ import { Messages, SyncComment, MarkdownContent } from './lib/comment.ts'
 
 export type PatchOptions = {
     client: Client
-    dataSourceId: string
     pageId: string
     baseDir: string
     trick: boolean
